@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday, Love! 🐱💕</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json"> <!-- optional for PWA -->
+</head>
+<body>
+  <!-- Loading -->
+  <div id="loading" class="screen">
+    <div class="loader">🐾 Preparing something special... 🐱</div>
+  </div>
+
+  <!-- Passcode -->
+  <div id="passcode-screen" class="screen">
+    <div class="passcard">
+      <h1>🔒 Our Secret Door</h1>
+      <p>Enter the code only we know...</p>
+      <input type="text" id="passcode" placeholder="e.g. meowmeow or 0807" maxlength="20">
+      <button onclick="checkPasscode()">Open the Surprise 💌</button>
+      <p id="error"></p>
+      <small>Hint: Something we both love 🐾</small>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <div id="main-content" class="hidden">
+    <nav class="navbar">
+      <a href="#home">Home</a>
+      <a href="#memories">Memories</a>
+      <a href="#messages">Messages</a>
+      <a href="#gifts">Gifts</a>
+      <button onclick="toggleTheme()">🌙</button>
+    </nav>
+
+    <section id="home" class="hero">
+      <h1 id="greeting">Happy Birthday, Shivam! 🎉🐱</h1>
+      <p class="subtitle">You make every day magical 💖</p>
+      <img id="hero-img" src="https://picsum.photos/id/237/800/600" alt="Us" class="hero-img">
+      <div class="music-player">
+        <button id="play-btn">▶ Play Our Song</button>
+        <audio id="bg-music" loop>
+          <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+    </section>
+
+    <section id="memories" class="section">
+      <h2>Our Beautiful Memories 📖</h2>
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <section id="messages" class="section">
+      <h2>Why I Love You</h2>
+      <div class="carousel" id="carousel"></div>
+    </section>
+
+    <section id="gifts" class="section">
+      <h2>Special Gifts for You 🎁</h2>
+      <button onclick="openGift()" class="gift-btn">Open Virtual Gift Box</button>
+      <div id="gift-content" class="hidden"></div>
+    </section>
+
+    <footer>
+      <p>Made with endless love 🐾💕 | <button onclick="shareSite()">Share this page</button></p>
+      <p id="countdown"></p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
